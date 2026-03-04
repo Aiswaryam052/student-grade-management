@@ -1,0 +1,18 @@
+<h2>Search Student</h2>
+
+<form method="POST">
+    Enter Name: <input type="text" name="name">
+    <button type="submit">Search</button>
+</form>
+
+{% if result %}
+    <h3>Student Found</h3>
+    Marks: {{ result.marks }} <br>
+    Average: {{ result.average }} <br>
+    Grade: {{ result.grade }}
+{% elif result == None and request.method == "POST" %}
+    <p>Student not found</p>
+{% endif %}
+
+<br>
+<a href="/">Back</a>

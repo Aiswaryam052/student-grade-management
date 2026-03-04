@@ -1,0 +1,19 @@
+<h2>Student Grade Manager</h2>
+
+<a href="/add">Add Student</a> |
+<a href="/search">Search Student</a>
+
+<h3>All Students</h3>
+
+{% if students %}
+    <ul>
+    {% for name, details in students.items() %}
+        <li>
+            {{ name }} - Grade: {{ details.grade }}
+            <a href="/delete/{{ name }}">Delete</a>
+        </li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>No student records found</p>
+{% endif %}
