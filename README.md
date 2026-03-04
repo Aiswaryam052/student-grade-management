@@ -25,13 +25,13 @@ This application allows users to:
 
 ## ⚙️ Installation & Setup
 
-### 1️⃣ Install Flask
+ 1️⃣ Install Flask
 
-### 2️⃣ Navigate to Project Folder
+ 2️⃣ Navigate to Project Folder
 
-### 3️⃣ Run the Application
+ 3️⃣ Run the Application
 
-### 4️⃣ Open in Browser
+ 4️⃣ Open in Browser
 
 ---
 
